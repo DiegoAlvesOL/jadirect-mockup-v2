@@ -1,0 +1,594 @@
+/**
+ * Purpose   : Get a Quote and Contact form page styles
+ * Consumed by: pages/quote.html, pages/contact.html
+ * Layer     : Presentation — Page Styles
+ */
+
+/* SHARED BASE (duplicated from home.css so quote.html/contact.html
+   don't need to depend on the landing-page-only stylesheet) */
+.section {
+  padding: 72px 0;
+}
+
+.section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 24px;
+  margin-top: 4px;
+}
+
+.solution-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+.solution-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--teal);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--teal);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: 'Barlow', sans-serif;
+  padding: 13px 28px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 8px;
+  letter-spacing: 0.3px;
+  align-self: flex-start;
+}
+
+.btn-primary:hover {
+  background: var(--teal-dark);
+}
+
+.btn-primary.full-width {
+  width: 100%;
+  align-self: unset;
+}
+
+.page-back-link {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-600);
+  margin-bottom: 24px;
+  transition: color 0.2s;
+}
+
+.page-back-link:hover {
+  color: var(--teal);
+}
+
+/* TWO-COLUMN FORM LAYOUT */
+.form-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.form-panel .eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray-600);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.form-panel h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--gray-900);
+  line-height: 1.1;
+  margin-top: 8px;
+}
+
+.form-panel p {
+  font-size: 14px;
+  color: var(--gray-600);
+  line-height: 1.6;
+  max-width: 420px;
+  margin-top: 12px;
+}
+
+.form-benefits {
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* CONTACT INFO LIST */
+.contact-info-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.contact-info-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+/* FORM CARD */
+.form-card {
+  background: #fff;
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-200);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-card h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 14px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-family: 'Barlow', sans-serif;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.1);
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-note {
+  font-size: 12px;
+  color: var(--gray-600);
+  line-height: 1.5;
+}
+
+/* SHIPNOW-STYLE INTRO BANNER (quote.html) */
+.shipnow-intro {
+  background: var(--teal);
+  padding: 56px 0;
+}
+
+.shipnow-intro-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.shipnow-intro .page-back-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.shipnow-intro .page-back-link:hover {
+  color: #fff;
+}
+
+.shipnow-intro .eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.shipnow-intro h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  margin: 12px 0 16px;
+}
+
+.shipnow-intro p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+/* SHIPNOW-STYLE LAYOUT (quote.html) */
+.shipnow-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 24px;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.shipnow-content {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.info-block h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 12px;
+}
+
+.info-block p {
+  font-size: 14px;
+  color: var(--gray-600);
+  line-height: 1.6;
+}
+
+/* WHO IS THIS FOR LIST */
+.who-list {
+  list-style: none;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.who-list li {
+  font-size: 14px;
+  color: var(--gray-800);
+  padding-left: 22px;
+  position: relative;
+}
+
+.who-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 8px;
+  height: 8px;
+  background: var(--teal);
+  border-radius: 50%;
+}
+
+/* HOW IT WORKS STEPS */
+.steps-list {
+  margin-top: 16px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.steps-list li {
+  font-size: 14px;
+  color: var(--gray-600);
+  line-height: 1.6;
+}
+
+.steps-list li strong {
+  color: var(--gray-900);
+}
+
+/* ADVANTAGES */
+.advantages-list {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.advantage-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.advantage-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--teal);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+.advantage-item h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 4px;
+}
+
+.advantage-item p {
+  font-size: 13px;
+  color: var(--gray-600);
+  line-height: 1.5;
+}
+
+/* FORM SIDEBAR (quote.html) */
+.shipnow-form-wrap {
+  position: sticky;
+  top: 80px;
+}
+
+.shipnow-form-card {
+  margin-bottom: 0;
+}
+
+.shipnow-form-note {
+  font-size: 12px;
+  color: var(--gray-600);
+  margin-top: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .form-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card {
+    padding: 24px;
+  }
+
+  .shipnow-layout {
+    grid-template-columns: 1fr;
+    padding: 32px 16px;
+    gap: 32px;
+  }
+
+  .shipnow-form-wrap {
+    position: static;
+  }
+
+  .advantages-list {
+    grid-template-columns: 1fr;
+  }
+
+  .shipnow-intro {
+    padding: 40px 0;
+  }
+
+  .shipnow-intro h1 {
+    font-size: 28px;
+  }
+}
+
+/* CONTACT PAGE HERO */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 80, 80, 0.55) 0%, rgba(0, 0, 0, 0.15) 70%, transparent 100%);
+}
+
+.contact-hero {
+  position: relative;
+  min-height: 380px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.contact-hero-image {
+  position: absolute;
+  inset: 0;
+  background: url('../../images/contact-hero.png') center/cover no-repeat;
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  width: 100%;
+}
+
+.contact-hero .page-back-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.contact-hero .page-back-link:hover {
+  color: #fff;
+}
+
+.contact-hero-content h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.1;
+  margin: 12px 0 8px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  max-width: 580px;
+}
+
+.contact-hero-sub {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 480px;
+}
+
+/* CONTACT CONCIERGE SECTION */
+.contact-concierge {
+  background: #fff;
+  padding: 72px 0;
+}
+
+.contact-concierge-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.contact-info-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--gray-900);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.contact-info-text {
+  font-size: 15px;
+  color: var(--gray-600);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: var(--gray-800);
+  margin-bottom: 16px;
+  transition: color 0.2s;
+  cursor: pointer;
+}
+
+.contact-detail:hover {
+  color: var(--teal);
+}
+
+.contact-detail a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-detail svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.6;
+}
+
+@media (max-width: 768px) {
+  .contact-concierge-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 28px;
+  }
+
+  .contact-info-title {
+    font-size: 32px;
+  }
+}
+
+/* QUOTE PAGE HERO */
+.quote-hero {
+  position: relative;
+  min-height: 380px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.quote-hero-image {
+  position: absolute;
+  inset: 0;
+  background: url('../../images/quote-hero.png') center/cover no-repeat;
+}
+
+.quote-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  width: 100%;
+}
+
+.quote-hero-content h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.1;
+  margin: 12px 0 8px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  max-width: 580px;
+}
+
+.quote-hero-sub {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 480px;
+}
+
+.quote-hero .page-back-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.quote-hero .page-back-link:hover {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .quote-hero {
+    min-height: 280px;
+  }
+
+  .quote-hero-content h1 {
+    font-size: 28px;
+  }
+}
